@@ -1,5 +1,3 @@
-# Termo de Abertura do Projeto (TAP)
-
 ## 1. Título do Projeto
 **Sistema de Gerenciamento de Pedidos - Madelar**
 
