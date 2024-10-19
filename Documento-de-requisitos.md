@@ -7,26 +7,31 @@ O desenvolvimento deste sistema visa eliminar a duplicidade de trabalho ao trans
 
 Este projeto é parte do curso de **Engenharia de Software** do IFPE e será utilizado como estudo de caso nas disciplinas de **Segurança e Auditoria de Sistemas**, **Tópicos Avançados em Redes de Computadores** e **Tópicos Avançados em Programação II**.
 
-## 3. Requisitos
+## 2. Tecnologias Utilizadas
 
-### 3.1. Requisitos Funcionais
+## 3. Plano de Testes
 
+## 4. Requisitos
 
-### 3.2. Requisitos Não Funcionais
+### 4.1. Requisitos Funcionais
 
+### 4.2. Requisitos Não Funcionais
 
-## 4. Casos de uso
+## 5. Casos de Uso
 
+### 5.1. Diagrama de Caso de Uso
 
-### 4.1. Diagrama de caso de uso
+### 5.2. Descrição dos Casos de Uso
 
-### 4.2. Descrição dos casos de uso
+## 6. Equipe
+A equipe de desenvolvimento do **Sistema de Gerenciamento de Solicitações de Pedidos - Madelar** é composta pelos seguintes membros:
 
-## 5. Equipe
+- **Everson Nascimento**: Responsável pelo **desenvolvimento front-end** e **UX/UI**, garantindo que a interface do sistema seja intuitiva e amigável para os usuários.
+- **Fábio Braz**: Atua como **UX/UI Designer**, **Product Owner (PO)** e **DevOps**, assegurando a qualidade da experiência do usuário, o alinhamento com as expectativas da Madelar e a gestão da infraestrutura do projeto.
+- **Gustavo Nascimento**: Desenvolvedor **back-end** e **DevOps**, responsável por implementar a lógica de negócios no sistema e garantir que a infraestrutura suporte as funcionalidades do projeto.
 
-
-## 6. Plano de Comunicação
-
+## 7. Plano de Comunicação
 
 ### Canais de Comunicação:
-<!-- Detalhe dos canais e frequência de comunicação. -->
+
+
