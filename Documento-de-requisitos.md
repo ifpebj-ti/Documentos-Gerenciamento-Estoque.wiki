@@ -85,15 +85,18 @@ O objetivo dos testes é garantir que o **Sistema de Gerenciamento de Solicitaç
 
 ## 4. Requisitos
 
+Todos os Requisitos listados neste documento foram atrelados a um ID possibilitando ser referenciado e imediatamente identificado em todo o contexto. Deste modo, estes podem ser representados com RF XX, ou RQ XX, quando se referir a um Requisito de Qualidade. Sendo que, o XX representa um número sequência para representar os requisitos. Assim como para cada requisito foi relatado uma descrição e um nível de prioridade, que pode ser “essencial” (requisito extremamente necessário para o bom funcionamento do sistema), “importante” (requisito relevante estar presente no sistema) ou “desejável” (requisito não urgente, que pode ser implementado em releases futuros do sistema).
+
+
 ### 4.1. Requisitos Funcionais
 
 ### 4.2. Requisitos Não Funcionais
+| **Número** | **Descrição**                                                       |
+|------------|----------------------------------------------------------------------|
+| RNF 001    | O sistema deve garantir disponibilidade de 99,5% do tempo de operação. |
+| RNF 002    | O sistema deve manter uma latência inferior a 2 segundos por requisição durante o uso normal. |
 
-## 5. Casos de Uso
 
-### 5.1. Diagrama de Caso de Uso
-
-### 5.2. Descrição dos Casos de Uso
 
 ## 6. Equipe
 A equipe de desenvolvimento do **Sistema de Gerenciamento de Solicitações de Pedidos - Madelar** é composta pelos seguintes membros:
