@@ -9,7 +9,79 @@ Este projeto é parte do curso de **Engenharia de Software** do IFPE e será uti
 
 ## 2. Tecnologias Utilizadas
 
+### 2.1. Linguagens de Programação
+- **Back-end**: Java
+- **Front-end**: JavaScript
+
+### 2.2. Frameworks e Bibliotecas
+- **Back-end**: Spring Boot
+- **Front-end**: Next.js
+
+### 2.3. Banco de Dados
+- **MySQL** para armazenamento e gerenciamento de dados
+
+### 2.4. Ferramentas de Versionamento de Código
+- **Git** para controle de versão
+- **GitHub** para hospedagem de repositórios e colaboração
+
+### 2.5. Ferramentas de DevOps
+- **Docker** para containerização e gerenciamento de ambientes
+- **Oracle** para serviços de DevOps e automação
+
 ## 3. Plano de Testes
+
+### 3.1. Objetivo dos Testes
+O objetivo dos testes é garantir que o **Sistema de Gerenciamento de Solicitações de Pedidos** da **Madelar** funcione corretamente, sem erros, e atenda aos requisitos funcionais e não funcionais especificados. Serão realizados testes contínuos ao longo do desenvolvimento para detectar e corrigir problemas o mais cedo possível.
+
+### 3.2. Tipos de Testes
+- **Testes de Unidade**: Verificar o funcionamento correto de componentes isolados, como funções e classes no back-end e front-end.
+- **Testes de Integração**: Garantir que os módulos do sistema funcionem corretamente em conjunto.
+- **Testes de Sistema**: Avaliar o comportamento do sistema como um todo, com foco na experiência do usuário e nas funcionalidades principais.
+- **Testes de Aceitação**: Validar que o sistema atende aos critérios de aceitação definidos pelo cliente.
+- **Testes de Performance**: Avaliar a capacidade do sistema de lidar com carga, garantindo que o desempenho atenda às expectativas.
+- **Testes de Segurança**: Testar a robustez do sistema contra vulnerabilidades de segurança e garantir o controle de acesso.
+- **Análise de Qualidade do Código**: Utilizar o **SonarQube** para realizar uma análise estática do código, verificando a presença de bugs, vulnerabilidades e problemas de manutenibilidade.
+
+### 3.3. Ferramentas de Testes
+- **JUnit**: Para testes de unidade e integração no back-end (Java com Spring Boot).
+- **Jest**: Para testes de unidade e interface no front-end (Next.js).
+- **Postman**: Para testes de API, garantindo que as requisições e respostas funcionem corretamente no sistema.
+- **JMeter**: Para testes de performance e carga, simulando múltiplos usuários e solicitações simultâneas.
+- **SonarQube**: Para análise contínua da qualidade do código, detectando bugs, vulnerabilidades e áreas que podem ser melhoradas.
+
+### 3.4. Cenários de Testes
+- **Teste de criação de uma nova solicitação de pedido**: Verificar se é possível criar solicitações corretamente e se todas as informações são armazenadas adequadamente no banco de dados.
+- **Teste de anexação de arquivos grandes**: Garantir que arquivos de tamanho superior a 10 MB possam ser anexados sem falhas.
+- **Teste de permissões de usuários**: Verificar se o controle de acesso está funcionando corretamente, garantindo que apenas usuários autorizados possam realizar determinadas ações.
+- **Teste de atualização e exclusão de pedidos**: Validar a capacidade do sistema de editar e excluir pedidos, com controle de permissões adequado.
+- **Teste de resposta do sistema sob carga**: Simular múltiplos usuários utilizando o sistema simultaneamente para verificar o desempenho.
+- **Análise de código**: Utilizar o **SonarQube** para garantir a qualidade do código e identificar possíveis melhorias.
+
+### 3.5. Critérios de Aceitação
+- O sistema deve processar, no mínimo, 100 solicitações de pedidos por hora, sem apresentar falhas.
+- Arquivos de até 20 MB devem ser anexados e armazenados corretamente.
+- O controle de acesso deve garantir que usuários sem permissão não consigam visualizar ou modificar pedidos.
+- O sistema deve manter uma latência inferior a 2 segundos por solicitação durante o uso normal.
+- O **SonarQube** deve identificar zero bugs críticos.
+
+### 3.6. Ambiente de Testes
+- **Banco de Dados**: MySQL
+- **Containerização**: Docker
+- **Ferramentas**: O ambiente de testes será configurado com MySQL para banco de dados, utilizando Docker para simular o ambiente de produção.
+
+### 3.7. Responsabilidades
+- **Desenvolvedores (Back-end e Front-end)**: Responsáveis pelos testes de unidade e integração, e pela análise contínua de qualidade do código com **SonarQube**.
+- **Equipe de QA**: Responsável pelos testes de sistema e aceitação.
+- **DevOps**: Responsável pelos testes de performance e segurança.
+
+### 3.8. Plano de Execução dos Testes
+- Os **testes de unidade** e **integração** serão executados automaticamente a cada commit no repositório, utilizando **JUnit** para o back-end e **Jest** para o front-end.
+- **Testes de sistema** e **aceitação** serão realizados ao final de cada sprint, garantindo que o sistema esteja estável antes de passar para a próxima fase do desenvolvimento.
+- **Testes de performance e segurança** serão executados em fases específicas do projeto, utilizando **JMeter** para simular a carga e testar a robustez do sistema.
+- A análise de **qualidade do código** com **SonarQube** será contínua durante o desenvolvimento.
+
+### 3.9. Relatórios de Testes
+- Todos os bugs encontrados serão documentados no **GitHub**, e os resultados dos testes serão compartilhados em relatórios gerados após cada ciclo de testes. Relatórios da análise do **SonarQube** serão revisados e discutidos durante as reuniões quinzenais.
 
 ## 4. Requisitos
 
@@ -32,6 +104,16 @@ A equipe de desenvolvimento do **Sistema de Gerenciamento de Solicitações de P
 
 ## 7. Plano de Comunicação
 
-### Canais de Comunicação:
+A comunicação entre a equipe de desenvolvimento e a **Madelar** será realizada de forma eficiente e estruturada para garantir o alinhamento entre todas as partes interessadas e o bom andamento do projeto.
 
+### Canais de Comunicação:
+- **Reuniões Online (Google Meet)**: Quinzenais, com o cliente e a equipe de desenvolvimento, para discutir o progresso e próximos passos.
+- **E-mails**: Para comunicações formais e envio de relatórios mensais de progresso e feedback.
+- **Ferramenta de Gestão de Projetos (GitHub)**: Utilizada para acompanhamento das tarefas, controle de versões, e gestão de documentação.
+- **WhatsApp**: Para comunicações rápidas e informais entre os membros da equipe.
+
+### Responsabilidades:
+- **Product Owner (Fábio Braz)**: Responsável por enviar relatórios ao cliente e supervisionar a comunicação geral do projeto.
+- **Equipe de Desenvolvimento**: Atualizações diárias no GitHub e participação ativa nas reuniões quinzenais.
+- **Cliente (Madelar)**: Participação nas reuniões e fornecimento de feedback sobre o andamento do projeto.
 
