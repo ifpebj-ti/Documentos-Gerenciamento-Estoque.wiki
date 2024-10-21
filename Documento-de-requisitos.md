@@ -101,6 +101,7 @@ Nesta seção, serão apresentados os Requisitos de Qualidade do projeto, requis
 
 #### 4.2.1 Apresentação requisitos não funcionais
 
+
 | **Número** | **Descrição**                                                       |
 |------------|----------------------------------------------------------------------|
 | RNF 001    | O sistema deve garantir disponibilidade de 99,5% do tempo de operação. |
@@ -116,6 +117,105 @@ Nesta seção, serão apresentados os Requisitos de Qualidade do projeto, requis
 | RNF 011    | A documentação do sistema deve ser mantida atualizada e acessível para todos os desenvolvedores. |
 
 #### 4.2.2 Descrição requisitos não funcionais
+
+| RNF 001 - O sistema deve garantir disponibilidade de 99,5% do tempo de operação. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 002 - O sistema deve manter uma latência inferior a 2 segundos por requisição durante o uso normal. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 003 - A interface deve ser intuitiva, permitindo que usuários sem conhecimentos técnicos utilizem o sistema eficientemente. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 004 - O sistema deve fornecer acompanhamento e retorno de feedback às ações do usuário no sistema. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 005 - O sistema deve utilizar autenticação OAuth2 com tokens JWT para controle de acesso seguro. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 006 - O sistema deve ser compatível com os navegadores mais utilizados. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 007 - O sistema deve atender às normas legais, tais como padrões e leis. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 008 - Todas as ações críticas dos usuários devem ser registradas para auditoria através de logs. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 009 - O sistema deve suportar o upload de arquivos de até 20 MB sem restrições de formato. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 010 - O sistema deve suportar um pipeline de integração contínua que execute build e testes automáticos após cada commit. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
+
+| RNF 011 - A documentação do sistema deve ser mantida atualizada e acessível para todos os desenvolvedores. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+|    |
+|       |
+| **Métricas**:                                                               |
+|  |
+| |
 
 ## 5. Casos de Uso
 
