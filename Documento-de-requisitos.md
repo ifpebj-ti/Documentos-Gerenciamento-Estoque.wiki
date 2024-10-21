@@ -85,18 +85,43 @@ O objetivo dos testes é garantir que o **Sistema de Gerenciamento de Solicitaç
 
 ## 4. Requisitos
 
-Todos os Requisitos listados neste documento foram atrelados a um ID possibilitando ser referenciado e imediatamente identificado em todo o contexto. Deste modo, estes podem ser representados com RF XX, ou RQ XX, quando se referir a um Requisito de Qualidade. Sendo que, o XX representa um número sequência para representar os requisitos. Assim como para cada requisito foi relatado uma descrição e um nível de prioridade, que pode ser “essencial” (requisito extremamente necessário para o bom funcionamento do sistema), “importante” (requisito relevante estar presente no sistema) ou “desejável” (requisito não urgente, que pode ser implementado em releases futuros do sistema).
-
+Todos os Requisitos listados neste documento foram atrelados a um ID possibilitando ser referenciado e imediatamente identificado em todo o contexto. Deste modo, estes podem ser representados com RF XX, ou RNF XX, quando se referir a um Requisito não funcional. Sendo que, o XX representa um número sequência para representar os requisitos. Assim como para cada requisito foi relatado uma descrição e um nível de prioridade, que pode ser “essencial” (requisito extremamente necessário para o bom funcionamento do sistema), “importante” (requisito relevante estar presente no sistema) ou “desejável” (requisito não urgente, que pode ser implementado em releases futuros do sistema).
 
 ### 4.1. Requisitos Funcionais
 
-### 4.2. Requisitos Não Funcionais
+Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o produto final entregue de valor ao cliente, de maneira em que venha satisfazer suas expectativas e que faça jus aos requisitos de qualidade requisitados.
+
+#### 4.1.1 Apresentação requisitos funcionais
+
+#### 4.2.1 Descrição requisitos funcionais
+
+### 4.2. Requisitos não funcionais
+
+Nesta seção, serão apresentados os Requisitos de Qualidade do projeto, requisitos esses que estão relacionados a como se dará o comportamento na execução das funcionalidades (RF), e ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção, tecnologias envolvidas, assim como as restrições e imposições de políticas organizacionais da empresa.
+
+#### 4.2.1 Apresentação requisitos não funcionais
+
 | **Número** | **Descrição**                                                       |
 |------------|----------------------------------------------------------------------|
 | RNF 001    | O sistema deve garantir disponibilidade de 99,5% do tempo de operação. |
 | RNF 002    | O sistema deve manter uma latência inferior a 2 segundos por requisição durante o uso normal. |
+| RNF 003    | A interface deve ser intuitiva, permitindo que usuários sem conhecimentos técnicos utilizem o sistema eficientemente. |
+| RNF 004    | O sistema deve fornecer acompanhamento e retorno de feedback às ações do usuário no sistema. |
+| RNF 005    | O sistema deve utilizar autenticação OAuth2 com tokens JWT para controle de acesso seguro. |
+| RNF 006    | O sistema deve ser compatível com os navegadores mais utilizados. |
+| RNF 007    | O sistema deve atender às normas legais, tais como padrões e leis. |
+| RNF 008    | Todas as ações críticas dos usuários devem ser registradas para auditoria através de logs. |
+| RNF 009    | O sistema deve suportar o upload de arquivos de até 20 MB sem restrições de formato. |
+| RNF 010    | O sistema deve suportar um pipeline de integração contínua que execute build e testes automáticos após cada commit. |
+| RNF 011    | A documentação do sistema deve ser mantida atualizada e acessível para todos os desenvolvedores. |
 
+#### 4.2.2 Descrição requisitos não funcionais
 
+## 5. Casos de Uso
+
+### 5.1. Diagrama de Caso de Uso
+
+### 5.2. Descrição dos Casos de Uso
 
 ## 6. Equipe
 A equipe de desenvolvimento do **Sistema de Gerenciamento de Solicitações de Pedidos - Madelar** é composta pelos seguintes membros:
