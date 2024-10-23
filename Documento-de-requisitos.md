@@ -97,10 +97,9 @@ Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o pr
 
 ### 4.2. Requisitos não funcionais
 
-Nesta seção, serão apresentados os Requisitos de Qualidade do projeto, requisitos esses que estão relacionados a como se dará o comportamento na execução das funcionalidades (RF), e ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção, tecnologias envolvidas, assim como as restrições e imposições de políticas organizacionais da empresa.
+Nesta seção, serão apresentados os requisitos não funcionais do projeto, requisitos esses que estão relacionados a como se dará o comportamento na execução das funcionalidades (RF), e ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção, tecnologias envolvidas, assim como as restrições e imposições de políticas organizacionais da empresa.
 
 #### 4.2.1 Apresentação requisitos não funcionais
-
 
 | **Número** | **Descrição**                                                       |
 |------------|----------------------------------------------------------------------|
@@ -121,101 +120,79 @@ Nesta seção, serão apresentados os Requisitos de Qualidade do projeto, requis
 | RNF 001 - O sistema deve garantir disponibilidade de 99,5% do tempo de operação. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| A disponibilidade do sistema mede a capacidade dele estar acessível e operacional para os usuários finais. O tempo de inatividade planejado, como manutenções, será considerado dentro do limite de tolerância para a métrica. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Disponibilidade medida mensalmente, com um limite de tempo de inatividade não superior a 3,65 horas por mês. |
 
 | RNF 002 - O sistema deve manter uma latência inferior a 2 segundos por requisição durante o uso normal. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| A latência se refere ao tempo que o sistema leva para processar uma solicitação de um usuário e retornar uma resposta. Um tempo de resposta baixo é essencial para garantir uma boa experiência do usuário. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Tempo de resposta médio inferior a 2 segundos em 95% das requisições. |
 
 | RNF 003 - A interface deve ser intuitiva, permitindo que usuários sem conhecimentos técnicos utilizem o sistema eficientemente. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| A interface deve ser fácil de navegar, com uma curva de aprendizado mínima, permitindo que usuários sem experiência técnica possam realizar suas tarefas sem dificuldades. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Resultados de testes de usabilidade com no mínimo 80% de sucesso nas tarefas definidas para usuários não técnicos. |
 
 | RNF 004 - O sistema deve fornecer acompanhamento e retorno de feedback às ações do usuário no sistema. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| O sistema deve ser capaz de fornecer respostas visuais ou por notificação sobre as ações do usuário (por exemplo, confirmação de sucesso ou erro ao enviar uma solicitação). |
 | **Métricas**:                                                               |
-|  |
-| |
+| Feedback visível para o usuário em menos de 1 segundo após qualquer ação relevante. |
 
 | RNF 005 - O sistema deve utilizar autenticação OAuth2 com tokens JWT para controle de acesso seguro. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| O sistema deve implementar autenticação segura usando OAuth2, onde os tokens JWT serão usados para gerenciar autenticação e autorização de usuários, garantindo proteção de dados e validação segura de permissões. |
 | **Métricas**:                                                               |
-|  |
-| |
+| 100% das requisições protegidas por autenticação JWT, tempo de validade do token de 30 minutos. |
 
 | RNF 006 - O sistema deve ser compatível com os navegadores mais utilizados. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| O sistema deve ser testado e funcionar corretamente em navegadores populares como Google Chrome, Firefox, Safari e Microsoft Edge. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Suporte para as três últimas versões estáveis dos navegadores mencionados; 95% de compatibilidade de funcionalidades. |
 
 | RNF 007 - O sistema deve atender às normas legais, tais como padrões e leis. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| O sistema deve estar em conformidade com as normas legais e regulatórias aplicáveis, incluindo a LGPD (Lei Geral de Proteção de Dados) e as leis de comércio eletrônico. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Auditoria anual para garantir conformidade; 100% das funcionalidades críticas compatíveis com as normas. |
 
 | RNF 008 - Todas as ações críticas dos usuários devem ser registradas para auditoria através de logs. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| Ações críticas, como exclusão de pedidos, atualizações de dados sensíveis e alterações de permissões, devem ser registradas em logs detalhados, incluindo data, hora e ID do usuário. |
 | **Métricas**:                                                               |
-|  |
-| |
+| 100% das ações críticas logadas e armazenadas, registros disponíveis para auditoria em até 24 horas. |
 
 | RNF 009 - O sistema deve suportar o upload de arquivos de até 20 MB sem restrições de formato. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| O sistema deve permitir o upload de arquivos grandes, como PDFs, imagens e vídeos, sem limitações de formato e com feedback ao usuário sobre o progresso do upload. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Suporte para upload de arquivos de até 20 MB, com tempo de upload de até 40 segundos em conexões de banda larga. |
 
 | RNF 010 - O sistema deve suportar um pipeline de integração contínua que execute build e testes automáticos após cada commit. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| O sistema deve integrar-se com ferramentas de CI/CD para garantir que builds automáticos e testes unitários/integrados sejam executados após cada commit, garantindo qualidade contínua. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Tempo de execução do pipeline inferior a 10 minutos; 100% de cobertura de testes unitários e 80% de cobertura de testes integrados. |
 
 | RNF 011 - A documentação do sistema deve ser mantida atualizada e acessível para todos os desenvolvedores. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-|    |
-|       |
+| A documentação técnica deve ser atualizada regularmente, incluindo instruções de instalação, uso e desenvolvimento, e disponibilizada para toda a equipe de desenvolvimento. |
 | **Métricas**:                                                               |
-|  |
-| |
+| Atualização mensal da documentação; 100% de cobertura para todos os componentes críticos do sistema. |
 
 ## 5. Casos de Uso
 
