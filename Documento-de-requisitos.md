@@ -93,6 +93,24 @@ Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o pr
 
 #### 4.1.1 Apresentação requisitos funcionais
 
+
+| **Número** | **Descrição**                                                       |
+|------------|----------------------------------------------------------------------|
+| RF 001    | Realizar login. |
+| RF 002    | Realizar logout. |
+| RF 003    | Recuperar senha. |
+| RF 004    | Gerar relatórios. |
+| RF 005    | Cadastrar novo usuário. |
+| RF 006    | Atualizar dados do usuário. |
+| RF 007    | Deletar usuário. |
+| RF 008    | Registrar log das atividades dos usuários. |
+| RF 009    | Salvar arquivos. |
+| RF 010    | Cadastrar pedidos. |
+| RF 011    | Listar pedidos. |
+| RF 012    | Filtrar pedido. |
+| RF 013    | Atualizar pedido. |
+| RF 013    | Acompanhamento do status dos pedidos(Em andamento, fazendo e concluído). |
+
 #### 4.2.1 Descrição requisitos funcionais
 
 ### 4.2. Requisitos não funcionais
