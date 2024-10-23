@@ -97,7 +97,7 @@ Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o pr
 
 ### 4.2. Requisitos não funcionais
 
-Nesta seção, serão apresentados os requisitos não funcionais do projeto, requisitos esses que estão relacionados a como se dará o comportamento na execução das funcionalidades (RF), e ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção, tecnologias envolvidas, assim como as restrições e imposições de políticas organizacionais da empresa.
+Nesta seção, serão apresentados os **requisitos não funcionais** do projeto, requisitos esses que estão relacionados a como se dará o comportamento na execução das funcionalidades (RF), e ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção, tecnologias envolvidas, assim como as restrições e imposições de políticas organizacionais da empresa.
 
 #### 4.2.1 Apresentação requisitos não funcionais
 
