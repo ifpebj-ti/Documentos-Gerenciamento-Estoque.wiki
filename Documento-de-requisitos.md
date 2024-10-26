@@ -1,9 +1,9 @@
-# Documento de Requisitos - Sistema de Gerenciamento de Solicitações de Pedidos - Madelar
+# Documento de Requisitos - Sistema de Gerenciamento de Estoque
 
 ## 1. Introdução
-Este projeto tem como objetivo o desenvolvimento de um **Sistema de Gerenciamento de Solicitações de Pedidos** para a empresa **Madelar**, em parceria com o **Instituto Federal de Pernambuco (IFPE) - Campus Belo Jardim**. O sistema será responsável por automatizar o processo de acompanhamento de pedidos, atualmente feito de maneira manual por meio da integração entre o sistema **Protheus** e o **Trello**.
+Este projeto tem como objetivo o desenvolvimento de um **Sistema de Gerenciamento de Solicitações de Estoque**. O sistema será responsável por automatizar o processo de acompanhamento de estoque, atualmente feito de maneira manual por muitas empresas
 
-O desenvolvimento deste sistema visa eliminar a duplicidade de trabalho ao transferir informações entre as plataformas, proporcionando uma interface única para acompanhamento de pedidos, controle de arquivos e status de produção. Com a nova solução, a **Madelar** poderá gerenciar suas solicitações de compra de forma mais eficiente, facilitando o monitoramento de todas as etapas do processo.
+O desenvolvimento deste sistema visa eliminar a necessidade de trabalho manual, proporcionando uma interface única para acompanhamento do estoque. Com a nova solução, qualquer empresa poderá gerenciar seu estoque de forma mais eficiente, facilitando o monitoramento de todas as etapas do processo.
 
 Este projeto é parte do curso de **Engenharia de Software** do IFPE e será utilizado como estudo de caso nas disciplinas de **Segurança e Auditoria de Sistemas**, **Tópicos Avançados em Redes de Computadores** e **Tópicos Avançados em Programação II**.
 
@@ -50,17 +50,17 @@ O objetivo dos testes é garantir que o **Sistema de Gerenciamento de Solicitaç
 - **SonarQube**: Para análise contínua da qualidade do código, detectando bugs, vulnerabilidades e áreas que podem ser melhoradas.
 
 ### 3.4. Cenários de Testes
-- **Teste de criação de uma nova solicitação de pedido**: Verificar se é possível criar solicitações corretamente e se todas as informações são armazenadas adequadamente no banco de dados.
-- **Teste de anexação de arquivos grandes**: Garantir que arquivos de tamanho superior a 10 MB possam ser anexados sem falhas.
+- **Teste de criação de um novo produto**: Verificar se é possível criar produtos corretamente e se todas as informações são armazenadas adequadamente no banco de dados.
+- **Teste de anexação de imagens**: Garantir que diferentes arquivos de imagens possam ser anexados sem falhas.
 - **Teste de permissões de usuários**: Verificar se o controle de acesso está funcionando corretamente, garantindo que apenas usuários autorizados possam realizar determinadas ações.
-- **Teste de atualização e exclusão de pedidos**: Validar a capacidade do sistema de editar e excluir pedidos, com controle de permissões adequado.
+- **Teste de atualização e exclusão de produtos**: Validar a capacidade do sistema de editar e excluir produtos, com controle de permissões adequado.
 - **Teste de resposta do sistema sob carga**: Simular múltiplos usuários utilizando o sistema simultaneamente para verificar o desempenho.
 - **Análise de código**: Utilizar o **SonarQube** para garantir a qualidade do código e identificar possíveis melhorias.
 
 ### 3.5. Critérios de Aceitação
-- O sistema deve processar, no mínimo, 100 solicitações de pedidos por hora, sem apresentar falhas.
-- Arquivos de até 20 MB devem ser anexados e armazenados corretamente.
-- O controle de acesso deve garantir que usuários sem permissão não consigam visualizar ou modificar pedidos.
+- O sistema deve processar, no mínimo, 100 solicitações de produtos por hora, sem apresentar falhas.
+- Arquivos de até 10 MB devem ser anexados e armazenados corretamente.
+- O controle de acesso deve garantir que usuários sem permissão não consigam visualizar ou modificar produtos.
 - O sistema deve manter uma latência inferior a 2 segundos por solicitação durante o uso normal.
 - O **SonarQube** deve identificar zero bugs críticos.
 
@@ -93,7 +93,6 @@ Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o pr
 
 #### 4.1.1 Apresentação requisitos funcionais
 
-
 | **Número** | **Descrição**                                                       |
 |------------|----------------------------------------------------------------------|
 | RF 001    | Realizar login. |
@@ -101,17 +100,131 @@ Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o pr
 | RF 003    | Recuperar senha. |
 | RF 004    | Gerar relatórios. |
 | RF 005    | Cadastrar novo usuário. |
-| RF 006    | Atualizar dados do usuário. |
+| RF 006    | Atualizar senha do usuário. |
 | RF 007    | Deletar usuário. |
 | RF 008    | Registrar log das atividades dos usuários. |
-| RF 009    | Salvar arquivos. |
-| RF 010    | Cadastrar pedidos. |
-| RF 011    | Listar pedidos. |
-| RF 012    | Filtrar pedido. |
-| RF 013    | Atualizar pedido. |
-| RF 013    | Acompanhamento do status dos pedidos(Em andamento, fazendo e concluído). |
+| RF 009    | Cadastrar produtos atrelados a uma empresa. |
+| RF 010    | Editar produtos atrelados a uma empresa. |
+| RF 011    | Listar produtos atrelados a uma empresa. |
+| RF 012    | Filtrar produtos atrelados a uma empresa. |
+| RF 013    | Excluir produtos atrelados a uma empresa. |
+| RF 014    | Listar usuários atrelados a uma empresa. |
+| RF 015    | Cadastrar quantidade crítica de produto atrelados a uma empresa. |
+| RF 015    | Enviar e-mail com alertar de produto em quantidade crítica. |
 
 #### 4.2.1 Descrição requisitos funcionais
+
+| RF 001 - Realizar login. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir que o usuário faça login com suas credenciais para acessar suas funcionalidades. |
+| **Métricas**:                                                               |
+| Tempo de resposta inferior a 2 segundos em 95% dos logins bem-sucedidos. |
+
+| RF 002 - Realizar logout. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir que o usuário faça logout, encerrando sua sessão com segurança. |
+| **Métricas**:                                                               |
+| Logout concluído em até 1 segundo após a solicitação. |
+
+| RF 003 - Recuperar senha. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir que o usuário recupere sua senha por meio de um processo seguro de verificação. |
+| **Métricas**:                                                               |
+| 100% das solicitações de recuperação enviadas ao e-mail registrado. |
+
+| RF 004 - Gerar relatórios. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve gerar relatórios em PDF ou xlsx com informações detalhadas sobre dados de estoque solicitados pelo usuário. |
+| **Métricas**:                                                               |
+| Relatórios gerados em até 10 segundos, com precisão mínima de 99%. |
+
+| RF 005 - Cadastrar novo usuário. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir o cadastro de novos usuários com informações como nome, senha, e-mail, função e empresa. |
+| **Métricas**:                                                               |
+| Cadastro concluído em até 5 segundos; 100% de conformidade com os campos obrigatórios. |
+
+| RF 006 - Atualizar senha do usuário. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir que a senha dos usuário seja atualizada, refletindo as mudanças no sistema. |
+| **Métricas**:                                                               |
+| Atualização realizada em até 3 segundos; 100% de precisão nos dados atualizados. |
+
+| RF 007 - Deletar usuário. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir que usuários sejam excluídos, com a remoção do seu acesso ao sistema. |
+| **Métricas**:                                                               |
+| Exclusão concluída em até 2 segundos. |
+
+| RF 008 - Registrar log das atividades dos usuários. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve registrar logs das atividades realizadas pelos usuários para fins de auditoria e segurança. |
+| **Métricas**:                                                               |
+| 100% das atividades críticas registradas com data, hora e ID do usuário. |
+
+| RF 009 - Cadastrar produtos atrelados a uma empresa. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir o cadastro de novos produtos no estoque, incluindo nome, código, categoria, quantidade atual, quantidade crítica e empresa. |
+| **Métricas**:                                                               |
+| Cadastro realizado em até 5 segundos; 100% dos produtos registrados com informações completas. |
+
+| RF 010 - Editar produtos atrelados a uma empresa. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir a edição dos dados dos produtos cadastrados, atualizando informações conforme necessário. |
+| **Métricas**:                                                               |
+| Edição concluída em até 3 segundos; 100% de precisão nas alterações. |
+
+| RF 011 - Listar produtos atrelados a uma empresa. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve listar todos os produtos cadastrados atrelados a uma empresa para fácil visualização e controle de estoque. |
+| **Métricas**:                                                               |
+| Lista carregada em até 2 segundos em 95% das consultas. |
+
+| RF 012 - Filtrar produtos atrelados a uma empresa. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir a filtragem de produtos atrelados a uma empresa por critérios como nome, categoria e código para facilitar a busca. |
+| **Métricas**:                                                               |
+| Filtro aplicado em até 2 segundos em 95% das consultas. |
+
+| RF 013 - Excluir produtos atrelados a uma empresa. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir a exclusão de produtos atrelados a uma empresa, removendo-os do estoque de forma segura e registrada. |
+| **Métricas**:                                                               |
+| Exclusão concluída em até 5 segundos após a solicitação. |
+
+| RF 014 - Listar usuários atrelados a uma empresa. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve listar todos os usuários associados a uma determinada empresa, exibindo suas informações. |
+| **Métricas**:                                                               |
+| Lista de usuários carregada em até 5 segundos em 95% das consultas. |
+
+| RF 015 - Cadastrar quantidade crítica de produto atrelados a uma empresa. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve permitir o cadastro de uma quantidade mínima de segurança para cada produto atrelados a uma empresa, que servirá como alerta. |
+| **Métricas**:                                                               |
+| Quantidade crítica registrada em até 5 segundos. |
+
+| RF 016 - Enviar e-mail com alerta de produto em quantidade crítica. |
+|----------------------------------------------------------------------------|
+| **Descrição**                                                              |
+| O sistema deve enviar um e-mail de alerta sempre que um produto atingir a quantidade crítica cadastrada. |
+| **Métricas**:                                                               |
+| E-mail enviado em até 2 minutos após o evento de quantidade crítica. |
 
 ### 4.2. Requisitos não funcionais
 
@@ -129,7 +242,7 @@ Nesta seção, serão apresentados os **requisitos não funcionais** do projeto,
 | RNF 006    | O sistema deve ser compatível com os navegadores mais utilizados. |
 | RNF 007    | O sistema deve atender às normas legais, tais como padrões e leis. |
 | RNF 008    | Todas as ações críticas dos usuários devem ser registradas para auditoria através de logs. |
-| RNF 009    | O sistema deve suportar o upload de arquivos de até 20 MB sem restrições de formato. |
+| RNF 009    | O sistema deve suportar o upload de arquivos de até 10 MB sem restrições de formato. |
 | RNF 010    | O sistema deve suportar um pipeline de integração contínua que execute build e testes automáticos após cada commit. |
 | RNF 011    | A documentação do sistema deve ser mantida atualizada e acessível para todos os desenvolvedores. |
 
@@ -194,9 +307,9 @@ Nesta seção, serão apresentados os **requisitos não funcionais** do projeto,
 | RNF 009 - O sistema deve suportar o upload de arquivos de até 20 MB sem restrições de formato. |
 |----------------------------------------------------------------------------|
 | **Descrição**                                                              |
-| O sistema deve permitir o upload de arquivos grandes, como PDFs, imagens e vídeos, sem limitações de formato e com feedback ao usuário sobre o progresso do upload. |
+| O sistema deve permitir o upload de arquivos de imagens, sem limitações de formato e com feedback ao usuário sobre o progresso do upload. |
 | **Métricas**:                                                               |
-| Suporte para upload de arquivos de até 20 MB, com tempo de upload de até 40 segundos em conexões de banda larga. |
+| Suporte para upload de arquivos de até 10 MB, com tempo de upload de até 40 segundos em conexões de banda larga. |
 
 | RNF 010 - O sistema deve suportar um pipeline de integração contínua que execute build e testes automáticos após cada commit. |
 |----------------------------------------------------------------------------|
