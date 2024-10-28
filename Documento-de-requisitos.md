@@ -110,7 +110,7 @@ Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o pr
 | RF 013    | Excluir produtos atrelados a uma empresa. |
 | RF 014    | Listar usuários atrelados a uma empresa. |
 | RF 015    | Cadastrar quantidade crítica de produto atrelados a uma empresa. |
-| RF 015    | Enviar e-mail com alertar de produto em quantidade crítica. |
+| RF 016    | Enviar e-mail com alertar de produto em quantidade crítica. |
 
 #### 4.2.1 Descrição requisitos funcionais
 
