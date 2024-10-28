@@ -325,20 +325,14 @@ Nesta seção, serão apresentados os **requisitos não funcionais** do projeto,
 | **Métricas**:                                                               |
 | Atualização mensal da documentação; 100% de cobertura para todos os componentes críticos do sistema. |
 
-## 5. Casos de Uso
-
-### 5.1. Diagrama de Caso de Uso
-
-### 5.2. Descrição dos Casos de Uso
-
-## 6. Equipe
+## 5. Equipe
 A equipe de desenvolvimento do **Sistema de Gerenciamento de Solicitações de Pedidos - Madelar** é composta pelos seguintes membros:
 
 - **Everson Nascimento**: Responsável pelo **desenvolvimento front-end** e **UX/UI**, garantindo que a interface do sistema seja intuitiva e amigável para os usuários.
 - **Fábio Braz**: Atua como **UX/UI Designer**, **Product Owner (PO)** e **DevOps**, assegurando a qualidade da experiência do usuário, o alinhamento com as expectativas da Madelar e a gestão da infraestrutura do projeto.
 - **Gustavo Nascimento**: Desenvolvedor **back-end** e **DevOps**, responsável por implementar a lógica de negócios no sistema e garantir que a infraestrutura suporte as funcionalidades do projeto.
 
-## 7. Plano de Comunicação
+## 6. Plano de Comunicação
 
 A comunicação entre a equipe de desenvolvimento e a **Madelar** será realizada de forma eficiente e estruturada para garantir o alinhamento entre todas as partes interessadas e o bom andamento do projeto.
 
