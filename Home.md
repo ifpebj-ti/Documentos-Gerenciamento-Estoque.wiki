@@ -1,6 +1,6 @@
-# Bem-vindo ao Projeto de Desenvolvimento de Software para Madelar
+# Bem-vindo ao Projeto de Desenvolvimento de Software para Gestão de Pedidos e Produtos
 
-Este repositório documenta o desenvolvimento de um sistema para a **Madelar**, uma empresa parceira do **Instituto Federal de Pernambuco - Campus Belo Jardim**. O projeto faz parte de uma parceria entre a **Madelar** e o curso de **Engenharia de Software**, envolvendo três disciplinas fundamentais:
+Este repositório documenta o desenvolvimento de um sistema de gestão de pedidos e organização de produtos, criado como parte de uma parceria com o **Instituto Federal de Pernambuco - Campus Belo Jardim** e o curso de **Engenharia de Software**. Este projeto foi desenvolvido para servir como uma solução flexível e adaptável para qualquer empresa que busque otimizar a gestão de pedidos e produtos.
 
 ### Disciplinas Envolvidas:
 - **Segurança e Auditoria de Sistemas**
@@ -8,14 +8,14 @@ Este repositório documenta o desenvolvimento de um sistema para a **Madelar**, 
 - **Tópicos Avançados em Programação II**
 
 ## Objetivo do Projeto
-O principal objetivo deste projeto é desenvolver um software customizado que atenda às necessidades da **Madelar**, garantindo que as soluções implementadas estejam de acordo com as boas práticas de segurança, redes e programação avançada. Este desenvolvimento será realizado por uma equipe de estudantes, e será avaliado tanto pelo corpo docente quanto pela empresa parceira, com base em critérios específicos definidos por cada disciplina.
+O principal objetivo deste projeto é desenvolver um software customizável que possa atender às necessidades de empresas diversas, oferecendo uma solução que se alinhe com boas práticas de segurança, redes e programação avançada. Este sistema foi elaborado por uma equipe de estudantes e será avaliado pelo corpo docente, com base em critérios específicos de cada disciplina.
 
 ## Estrutura de Avaliação
 O projeto será avaliado com base nos seguintes critérios:
 
 - **Segurança e Auditoria de Sistemas**: Implementação de boas práticas de segurança e auditoria no sistema.
 - **Tópicos Avançados em Redes de Computadores**: Integração eficiente do sistema com a rede da empresa, garantindo desempenho e confiabilidade.
-- **Tópicos Avançados em Programação II**: Desenvolvimento do sistema utilizando conceitos avançados de programação, atendendo aos requisitos funcionais e não funcionais da empresa.
+- **Tópicos Avançados em Programação II**: Desenvolvimento do sistema utilizando conceitos avançados de programação, atendendo aos requisitos funcionais e não funcionais.
 
 ## Documentação
 Ao longo do desenvolvimento, este Wiki servirá como uma central de documentação, onde postaremos informações detalhadas sobre as seguintes áreas:
@@ -26,7 +26,7 @@ Ao longo do desenvolvimento, este Wiki servirá como uma central de documentaç�
 - Detalhes sobre testes e auditorias realizados
 
 ## Colaborações
-A equipe de desenvolvimento é composta por alunos do curso de Engenharia de Software do IFPE, em parceria com a empresa Madelar. Todo o processo de desenvolvimento é supervisionado por professores e colaboradores da empresa, garantindo que o projeto atenda às expectativas de todas as partes envolvidas.
+A equipe de desenvolvimento é composta por alunos do curso de Engenharia de Software do IFPE, sob supervisão de professores e orientadores, garantindo que o projeto atenda às expectativas das empresas que venham a adotar esta solução.
 
 ### Equipe:
 - **Fábio Braz**
