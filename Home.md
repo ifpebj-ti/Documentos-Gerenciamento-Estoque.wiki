@@ -29,6 +29,6 @@ Ao longo do desenvolvimento, este Wiki servirá como uma central de documentaç�
 A equipe de desenvolvimento é composta por alunos do curso de Engenharia de Software do IFPE, sob supervisão de professores e orientadores, garantindo que o projeto atenda às expectativas das empresas que venham a adotar esta solução.
 
 ## 6. Equipe:
-1. **Fábio Braz**
-2. **Everson Nascimento**
-3. **Gustavo Henrique**
+* **Fábio Braz**
+* **Everson Nascimento**
+* **Gustavo Henrique**
