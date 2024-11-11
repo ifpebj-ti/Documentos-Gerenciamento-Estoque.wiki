@@ -2,7 +2,7 @@
 
 Este repositório documenta o desenvolvimento de um sistema de gestão de pedidos e organização de produtos, criado como parte de uma parceria com o **Instituto Federal de Pernambuco - Campus Belo Jardim** e o curso de **Engenharia de Software**. Este projeto foi desenvolvido para servir como uma solução flexível e adaptável para qualquer empresa que busque otimizar a gestão de pedidos e produtos.
 
-### 1. Disciplinas Envolvidas:
+## 1. Disciplinas Envolvidas:
 - **Segurança e Auditoria de Sistemas**
 - **Tópicos Avançados em Redes de Computadores**
 - **Tópicos Avançados em Programação II**
@@ -28,7 +28,7 @@ Ao longo do desenvolvimento, este Wiki servirá como uma central de documentaç�
 ## 5. Colaborações
 A equipe de desenvolvimento é composta por alunos do curso de Engenharia de Software do IFPE, sob supervisão de professores e orientadores, garantindo que o projeto atenda às expectativas das empresas que venham a adotar esta solução.
 
-### 6. Equipe:
+## 6. Equipe:
 1. **Fábio Braz**
 2. **Everson Nascimento**
 3. **Gustavo Henrique**
