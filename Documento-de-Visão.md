@@ -23,8 +23,8 @@ Os usuários finais do sistema serão:
 5. ### Interface de fácil utilização e suporte para múltiplos usuários.
 
 ### Excluído do Projeto:
-- Customizações diretas no sistema ERP que requeiram linguagens específicas não dominadas pela equipe.
-- Gestão de processos empresariais fora do escopo de solicitações de compras.
+1. ### Customizações diretas no sistema ERP que requeiram linguagens específicas não dominadas pela equipe.
+2. ### Gestão de processos empresariais fora do escopo de solicitações de compras.
 
 ## 5. Requisitos Funcionais
 - Integração automática com o banco de dados do ERP para importação de solicitações de compra.
