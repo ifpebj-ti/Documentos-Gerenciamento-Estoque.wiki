@@ -16,11 +16,11 @@ Os usuários finais do sistema serão:
 
 ## 4. Escopo
 ### Incluído no Projeto:
-1. - Desenvolvimento de uma plataforma web para o gerenciamento de pedidos realizados no sistema ERP da empresa.
-1. - Integração com o sistema ERP da empresa (como o Protheus da TOTVS).
-1. - Funcionalidades para anexação de arquivos de grande tamanho, sem as restrições de outras ferramentas.
-1. - Ferramentas para acompanhamento do status e produção de cada pedido.
-1. - Interface de fácil utilização e suporte para múltiplos usuários.
+1. ### Desenvolvimento de uma plataforma web para o gerenciamento de pedidos realizados no sistema ERP da empresa.
+2. ### Integração com o sistema ERP da empresa (como o Protheus da TOTVS).
+3. ### Funcionalidades para anexação de arquivos de grande tamanho, sem as restrições de outras ferramentas.
+4. ### Ferramentas para acompanhamento do status e produção de cada pedido.
+5. ### Interface de fácil utilização e suporte para múltiplos usuários.
 
 ### Excluído do Projeto:
 - Customizações diretas no sistema ERP que requeiram linguagens específicas não dominadas pela equipe.
