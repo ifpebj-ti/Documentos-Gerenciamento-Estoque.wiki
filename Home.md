@@ -3,9 +3,9 @@
 Este repositório documenta o desenvolvimento de um sistema de gestão de pedidos e organização de produtos, criado como parte de uma parceria com o **Instituto Federal de Pernambuco - Campus Belo Jardim** e o curso de **Engenharia de Software**. Este projeto foi desenvolvido para servir como uma solução flexível e adaptável para qualquer empresa que busque otimizar a gestão de pedidos e produtos.
 
 ## 1. Disciplinas Envolvidas:
-- **Segurança e Auditoria de Sistemas**
-- **Tópicos Avançados em Redes de Computadores**
-- **Tópicos Avançados em Programação II**
+- ### Segurança e Auditoria de Sistemas
+- ### Tópicos Avançados em Redes de Computadores
+- ### Tópicos Avançados em Programação II
 
 ## 2. Objetivo do Projeto
 O principal objetivo deste projeto é desenvolver um software customizável que possa atender às necessidades de empresas diversas, oferecendo uma solução que se alinhe com boas práticas de segurança, redes e programação avançada. Este sistema foi elaborado por uma equipe de estudantes e será avaliado pelo corpo docente, com base em critérios específicos de cada disciplina.
