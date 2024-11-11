@@ -111,119 +111,25 @@ Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o pr
 | RF 014    | Visualizar detalhes dos produtos.                                                                       | Como um usuário, quero visualizar os detalhes de um produto para decidir sobre sua compra ou uso. | O sistema deve exibir informações como nome, categoria, quantidade e preço do produto. | Desejável |
 | RF 015    | Editar dados do usuário.                                                                                | Como um usuário, quero poder editar meus dados, como email ou telefone, para manter meu perfil atualizado. | O sistema deve permitir que o usuário edite seus dados com confirmação de alteração. | Importante |
 
-#### 4.2.1 Descrição requisitos funcionais
+#### 4.1.2 Descrição dos Requisitos Funcionais
 
-| RF 001 - Realizar login. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir que o usuário faça login com suas credenciais para acessar suas funcionalidades. |
-| **Métricas**:                                                               |
-| Tempo de resposta inferior a 2 segundos em 95% dos logins bem-sucedidos. |
-
-| RF 002 - Realizar logout. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir que o usuário faça logout, encerrando sua sessão com segurança. |
-| **Métricas**:                                                               |
-| Logout concluído em até 1 segundo após a solicitação. |
-
-| RF 003 - Recuperar senha. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir que o usuário recupere sua senha por meio de um processo seguro de verificação. |
-| **Métricas**:                                                               |
-| 100% das solicitações de recuperação enviadas ao e-mail registrado. |
-
-| RF 004 - Gerar relatórios. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve gerar relatórios em PDF ou xlsx com informações detalhadas sobre dados de estoque solicitados pelo usuário. |
-| **Métricas**:                                                               |
-| Relatórios gerados em até 10 segundos, com precisão mínima de 99%. |
-
-| RF 005 - Cadastrar novo usuário. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir o cadastro de novos usuários com informações como nome, senha, e-mail, função e empresa. |
-| **Métricas**:                                                               |
-| Cadastro concluído em até 5 segundos; 100% de conformidade com os campos obrigatórios. |
-
-| RF 006 - Atualizar senha do usuário. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir que a senha dos usuário seja atualizada, refletindo as mudanças no sistema. |
-| **Métricas**:                                                               |
-| Atualização realizada em até 3 segundos; 100% de precisão nos dados atualizados. |
-
-| RF 007 - Deletar usuário. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir que usuários sejam excluídos, com a remoção do seu acesso ao sistema. |
-| **Métricas**:                                                               |
-| Exclusão concluída em até 2 segundos. |
-
-| RF 008 - Registrar log das atividades dos usuários. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve registrar logs das atividades realizadas pelos usuários para fins de auditoria e segurança. |
-| **Métricas**:                                                               |
-| 100% das atividades críticas registradas com data, hora e ID do usuário. |
-
-| RF 009 - Cadastrar produtos atrelados a uma empresa. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir o cadastro de novos produtos no estoque, incluindo nome, código, categoria, quantidade atual, quantidade crítica e empresa. |
-| **Métricas**:                                                               |
-| Cadastro realizado em até 5 segundos; 100% dos produtos registrados com informações completas. |
-
-| RF 010 - Editar produtos atrelados a uma empresa. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir a edição dos dados dos produtos cadastrados, atualizando informações conforme necessário. |
-| **Métricas**:                                                               |
-| Edição concluída em até 3 segundos; 100% de precisão nas alterações. |
-
-| RF 011 - Listar produtos atrelados a uma empresa. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve listar todos os produtos cadastrados atrelados a uma empresa para fácil visualização e controle de estoque. |
-| **Métricas**:                                                               |
-| Lista carregada em até 2 segundos em 95% das consultas. |
-
-| RF 012 - Filtrar produtos atrelados a uma empresa. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir a filtragem de produtos atrelados a uma empresa por critérios como nome, categoria e código para facilitar a busca. |
-| **Métricas**:                                                               |
-| Filtro aplicado em até 2 segundos em 95% das consultas. |
-
-| RF 013 - Excluir produtos atrelados a uma empresa. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir a exclusão de produtos atrelados a uma empresa, removendo-os do estoque de forma segura e registrada. |
-| **Métricas**:                                                               |
-| Exclusão concluída em até 5 segundos após a solicitação. |
-
-| RF 014 - Listar usuários atrelados a uma empresa. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve listar todos os usuários associados a uma determinada empresa, exibindo suas informações. |
-| **Métricas**:                                                               |
-| Lista de usuários carregada em até 5 segundos em 95% das consultas. |
-
-| RF 015 - Cadastrar quantidade crítica de produto atrelados a uma empresa. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve permitir o cadastro de uma quantidade mínima de segurança para cada produto atrelados a uma empresa, que servirá como alerta. |
-| **Métricas**:                                                               |
-| Quantidade crítica registrada em até 5 segundos. |
-
-| RF 016 - Enviar e-mail com alerta de produto em quantidade crítica. |
-|----------------------------------------------------------------------------|
-| **Descrição**                                                              |
-| O sistema deve enviar um e-mail de alerta sempre que um produto atingir a quantidade crítica cadastrada. |
-| **Métricas**:                                                               |
-| E-mail enviado em até 2 minutos após o evento de quantidade crítica. |
+| **ID**      | **Requisito Funcional**                            | **Descrição**                                                                                                             | **Métricas**                                                                                   |
+|-------------|----------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+| RF 001      | Realizar login                                     | O sistema deve permitir que o usuário faça login com suas credenciais para acessar suas funcionalidades.                  | Tempo de resposta inferior a 2 segundos em 95% dos logins bem-sucedidos.                       |
+| RF 002      | Realizar logout                                    | O sistema deve permitir que o usuário faça logout, encerrando sua sessão com segurança.                                   | Logout concluído em até 1 segundo após a solicitação.                                          |
+| RF 003      | Recuperar senha                                    | O sistema deve permitir que o usuário recupere sua senha por meio de um processo seguro de verificação.                   | 100% das solicitações de recuperação enviadas ao e-mail registrado.                            |
+| RF 004      | Buscar pedidos no estoque                          | O sistema deve permitir a busca de pedidos no estoque para verificar a disponibilidade de itens.                          | Resultados de busca retornados em até 3 segundos.                                              |
+| RF 005      | Cadastrar novo usuário                             | O sistema deve permitir o cadastro de novos usuários com informações como nome, senha, e-mail, função e empresa.          | Cadastro concluído em até 5 segundos; 100% de conformidade com os campos obrigatórios.          |
+| RF 006      | Atualizar senha do usuário                         | O sistema deve permitir que a senha do usuário seja atualizada de maneira segura.                                         | Atualização realizada em até 3 segundos; 100% de precisão nos dados atualizados.               |
+| RF 007      | Deletar usuário                                    | O sistema deve permitir a exclusão de usuários, removendo seu acesso ao sistema.                                          | Exclusão concluída em até 2 segundos.                                                          |
+| RF 008      | Cadastrar quantidade crítica de produto            | O sistema deve permitir o cadastro de uma quantidade mínima de segurança para cada produto, que servirá como alerta.      | Quantidade crítica registrada em até 5 segundos.                                               |
+| RF 009      | Cadastrar produtos no estoque                      | O sistema deve permitir o cadastro de novos produtos no estoque, incluindo nome, código, categoria, quantidade e preço.   | Cadastro realizado em até 5 segundos; 100% dos produtos registrados com informações completas. |
+| RF 010      | Editar produtos do estoque                         | O sistema deve permitir a edição dos dados dos produtos cadastrados, atualizando informações conforme necessário.         | Edição concluída em até 3 segundos; 100% de precisão nas alterações.                           |
+| RF 011      | Filtrar produtos do estoque por categoria          | O sistema deve permitir a filtragem de produtos por critérios como nome, categoria e código para facilitar a busca.       | Filtro aplicado em até 2 segundos em 95% das consultas.                                       |
+| RF 012      | Excluir produtos do estoque                        | O sistema deve permitir a exclusão de produtos do estoque, removendo-os de forma segura e registrada.                     | Exclusão concluída em até 5 segundos após a solicitação.                                       |
+| RF 013      | Buscar usuários                                    | O sistema deve permitir a busca de usuários cadastrados, para verificar e atualizar informações, se necessário.           | Resultados de busca retornados em até 3 segundos.                                              |
+| RF 014      | Visualizar detalhes dos produtos                   | O sistema deve permitir a visualização dos detalhes de cada produto, incluindo nome, categoria, quantidade e preço.       | Informações de produtos carregadas em até 2 segundos em 95% das consultas.                     |
+| RF 015      | Editar dados do usuário                            | O sistema deve permitir a edição dos dados de um usuário, como email e telefone.                                          | Atualização realizada em até 3 segundos; 100% de precisão nas alterações.                      |
 
 ### 4.2. Requisitos não funcionais
 
