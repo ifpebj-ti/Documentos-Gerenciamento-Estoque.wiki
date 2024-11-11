@@ -91,26 +91,25 @@ Todos os Requisitos listados neste documento foram atrelados a um ID possibilita
 
 Entende-se como **requisitos funcionais**, as funcionalidades esperadas que o produto final entregue de valor ao cliente, de maneira em que venha satisfazer suas expectativas e que faça jus aos requisitos de qualidade requisitados.
 
-#### 4.1.1 Apresentação requisitos funcionais
+#### 4.1.1 Apresentação dos Requisitos Funcionais
 
-| **Número** | **Descrição**                                                       |
-|------------|----------------------------------------------------------------------|
-| RF 001    | Realizar login. |
-| RF 002    | Realizar logout. |
-| RF 003    | Recuperar senha. |
-| RF 004    | Gerar relatórios. |
-| RF 005    | Cadastrar novo usuário. |
-| RF 006    | Atualizar senha do usuário. |
-| RF 007    | Deletar usuário. |
-| RF 008    | Registrar log das atividades dos usuários. |
-| RF 009    | Cadastrar produtos atrelados a uma empresa. |
-| RF 010    | Editar produtos atrelados a uma empresa. |
-| RF 011    | Listar produtos atrelados a uma empresa. |
-| RF 012    | Filtrar produtos atrelados a uma empresa. |
-| RF 013    | Excluir produtos atrelados a uma empresa. |
-| RF 014    | Listar usuários atrelados a uma empresa. |
-| RF 015    | Cadastrar quantidade crítica de produto atrelados a uma empresa. |
-| RF 016    | Enviar e-mail com alertar de produto em quantidade crítica. |
+| **ID** | **Descrição**                                                                                             | **História de Usuário**                                                                                                                                                                      |**Critério de Aceitação**                                                                                              |**Prioridade** |
+|------------|-----------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------|---------------|
+| RF 001    | Realizar login.                                                                                         | Como um usuário, quero realizar login sempre que entrar no sistema para ter uma melhor segurança, pois nem todo mundo pode acessar.  | Todo usuário deve realizar login com email e senha para acessar o sistema. | Essencial        |
+| RF 002    | Realizar logout.                                                                                       | Como um usuário, quero realizar logout para encerrar minha sessão com segurança após o uso do sistema. | O sistema deve encerrar a sessão do usuário com uma mensagem de confirmação após o logout. | Essencial |
+| RF 003    | Recuperar senha.                                                                                        | Como um usuário, quero poder recuperar minha senha caso eu a esqueça para ter acesso ao sistema novamente. | O sistema deve permitir que o usuário solicite um email com link de recuperação de senha. | Essencial |
+| RF 004    | Buscar pedidos no estoque.                                                                               | Como um usuário, quero buscar pedidos no estoque para verificar se há itens disponíveis antes de confirmar vendas. | O sistema deve retornar resultados com base na busca por código, nome ou categoria do pedido. | Importante |
+| RF 005    | Cadastrar novo usuário.                                                                                 | Como um administrador, quero cadastrar novos usuários para garantir que somente pessoas autorizadas acessem o sistema. | O sistema deve validar e salvar dados como nome, email e função para o novo usuário. | Essencial |
+| RF 006    | Atualizar senha do usuário.                                                                             | Como um usuário, quero poder atualizar minha senha regularmente para manter minha conta segura. | O sistema deve permitir atualização de senha mediante confirmação da senha antiga. | Importante |
+| RF 007    | Deletar usuário.                                                                                        | Como um administrador, quero poder deletar usuários para revogar acesso de pessoas que não utilizam mais o sistema. | O sistema deve excluir usuários e exibir uma confirmação da exclusão. | Importante |
+| RF 008    | Cadastrar quantidade crítica de produto.                                                                | Como um administrador, quero cadastrar a quantidade crítica para cada produto, para facilitar o controle de estoque. | O sistema deve permitir cadastrar uma quantidade mínima e notificar quando o estoque atingir esse nível. | Importante |
+| RF 009    | Cadastrar produtos no estoque.                                                                          | Como um administrador, quero cadastrar produtos no estoque para garantir que todos os itens estejam disponíveis no sistema. | O sistema deve salvar os dados dos produtos como nome, categoria, preço e quantidade. | Essencial |
+| RF 010    | Editar produtos do estoque.                                                                             | Como um administrador, quero editar as informações de produtos para atualizar detalhes como preço e quantidade. | O sistema deve permitir editar dados do produto com um feedback de confirmação de sucesso. | Importante |
+| RF 011    | Filtrar produtos do estoque por categoria.                                                              | Como um usuário, quero filtrar produtos por categoria para localizar itens mais facilmente. | O sistema deve exibir uma lista filtrada dos produtos conforme a categoria selecionada. | Desejável |
+| RF 012    | Excluir produtos do estoque.                                                                            | Como um administrador, quero poder excluir produtos do estoque para manter os registros atualizados e remover itens descontinuados. | O sistema deve permitir exclusão de produtos e confirmar a ação antes de finalizá-la. | Importante |
+| RF 013    | Buscar usuários.                                                                                        | Como um administrador, quero buscar usuários cadastrados para verificar e atualizar informações, se necessário. | O sistema deve permitir buscar usuários por nome ou email e exibir os detalhes básicos. | Desejável |
+| RF 014    | Visualizar detalhes dos produtos.                                                                       | Como um usuário, quero visualizar os detalhes de um produto para decidir sobre sua compra ou uso. | O sistema deve exibir informações como nome, categoria, quantidade e preço do produto. | Desejável |
+| RF 015    | Editar dados do usuário.                                                                                | Como um usuário, quero poder editar meus dados, como email ou telefone, para manter meu perfil atualizado. | O sistema deve permitir que o usuário edite seus dados com confirmação de alteração. | Importante |
 
 #### 4.2.1 Descrição requisitos funcionais
 
