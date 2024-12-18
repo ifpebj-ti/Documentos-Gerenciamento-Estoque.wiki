@@ -32,3 +32,7 @@ A equipe de desenvolvimento é composta por alunos do curso de Engenharia de Sof
 - ### Fábio Braz
 - ### Everson Nascimento
 - ### Gustavo Henrique
+
+## Link da Apresentação do Projeto
+
+[Ir para apresentação](https://prezi.com/view/ju5w1fCync10Zo8HD7GN/)
